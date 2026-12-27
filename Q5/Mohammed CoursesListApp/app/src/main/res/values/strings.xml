@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Courses List</string>
+
+    <string name="course_1_title">Architecture</string>
+    <string name="course_1_credits">58</string>
+
+    <string name="course_2_title">Automotive</string>
+    <string name="course_2_credits">30</string>
+
+    <string name="course_3_title">Biology</string>
+    <string name="course_3_credits">90</string>
+
+    <string name="course_4_title">Crafts</string>
+    <string name="course_4_credits">121</string>
+
+    <string name="course_5_title">Business</string>
+    <string name="course_5_credits">78</string>
+
+    <string name="course_6_title">Culinary</string>
+    <string name="course_6_credits">118</string>
+
+    <string name="course_7_title">Design</string>
+    <string name="course_7_credits">423</string>
+
+    <string name="course_8_title">Ecology</string>
+    <string name="course_8_credits">28</string>
+
+    <string name="course_9_title">Engineering</string>
+    <string name="course_9_credits">67</string>
+
+    <string name="course_10_title">Fashion</string>
+    <string name="course_10_credits">92</string>
+
+    <string name="course_11_title">Finance</string>
+    <string name="course_11_credits">100</string>
+
+    <string name="course_12_title">Film</string>
+    <string name="course_12_credits">165</string>
+</resources>
